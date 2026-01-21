@@ -82,7 +82,7 @@ clasp push
 ### 9. Set Up the Script
 
 1. Go to [script.google.com](https://script.google.com)
-2. Open your "Gmail Auto Labeler" project
+2. Open your "Inbox Auto Labeler" project
 3. Run the `setSpreadsheetId` function first (grant permissions when asked)
 4. Run the `processEmails` function to test it manually
 5. Run the `setupTrigger` function to enable automatic processing every 15 minutes
